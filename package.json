@@ -1,0 +1,45 @@
+{
+  "name": "sic-escrow-ai-sdk",
+  "version": "0.1.0",
+  "description": "Safe-by-default Vercel AI SDK integration for SIC USDC task escrow (sic-escrow-mcp) on Base.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/tools.test.ts",
+    "demo": "node src/demo.ts",
+    "demo:anvil": "node src/demo.ts --execute"
+  },
+  "dependencies": {
+    "ai": "^5.0.0",
+    "sic-escrow-mcp": "^0.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "vercel-ai-sdk",
+    "ai-sdk",
+    "sic-escrow",
+    "sic-escrow-mcp",
+    "mcp",
+    "usdc",
+    "escrow",
+    "base",
+    "ai-agents"
+  ]
+}
